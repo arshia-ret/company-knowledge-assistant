@@ -1,0 +1,21 @@
+# Secrets - never upload these
+.env
+.streamlit/secrets.toml
+
+# Uploaded files and Python cache
+temp/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Mac system files
+.DS_Store
+__MACOSX/
+# PyCharm settings
+# PyCharm settings
+.idea/
+
+
