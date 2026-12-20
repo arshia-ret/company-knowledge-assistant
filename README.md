@@ -2,7 +2,7 @@
 
 A RAG (Retrieval-Augmented Generation) chatbot that lets you upload company PDFs (policies, handbooks, leave rules) and ask questions about them in plain language. Every answer shows the file and page number it came from.
 
-**Live demo:** _add your Streamlit Community Cloud link here_
+
 
 ## Features
 - Upload one or more PDFs and ask questions in a chat interface
