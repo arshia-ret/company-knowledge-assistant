@@ -1,4 +1,4 @@
-# 🤖 Company Knowledge Assistant
+#  Company Knowledge Assistant
 
 A RAG (Retrieval-Augmented Generation) chatbot that lets you upload company PDFs (policies, handbooks, leave rules) and ask questions about them in plain language. Every answer shows the file and page number it came from.
 
