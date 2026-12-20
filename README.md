@@ -47,5 +47,5 @@ Get a free Groq API key at https://console.groq.com.
 app.py           # Streamlit interface: upload, chat, sources
 rag_utils.py     # RAG pipeline: load, split, embed, retrieve, answer
 requirements.txt
-.env.example     # template for your API key
+
 ```
